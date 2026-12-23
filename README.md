@@ -1,6 +1,8 @@
 <p align="center"><img src="logo.png" width="120" alt="QuoteBill"></p>
 
 # QuoteBill MCP server
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-auto1225-quotebill-mcp-461beef1/badge.svg)](https://www.tensorblock.co/mcp/servers/github-auto1225-quotebill-mcp-461beef1)
+
 
 Draft quotations, invoices and the other documents of a sale from the AI assistant you already use. QuoteBill's remote MCP server gives ChatGPT, Claude, Gemini and any other MCP client:
 
